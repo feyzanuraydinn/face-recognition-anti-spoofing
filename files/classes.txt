@@ -1,0 +1,80 @@
+0: Adele  
+1: Amy Acker  
+2: Ana De Armas  
+3: Angelina Jolie  
+4: Ashton Kutcher  
+5: Aubrey Plaza  
+6: Avril Lavigne  
+7: Barbara Palvin  
+8: Benedict Cumberbatch  
+9: Beyonce  
+10: Blake Lively  
+11: Brad Pitt  
+12: Brie Larson  
+13: Britney Spears  
+14: Cate Blanchett  
+15: Chris Evans  
+16: Chris Hemsworth  
+17: Chris Pratt  
+18: Cobie Smulders  
+19: Cristiano Ronaldo  
+20: David Beckham  
+21: Donald Faison  
+22: Drake  
+23: Dwayne Johnson  
+24: Elizabeth Olsen  
+25: Emilia Clarke  
+26: Evan Peters  
+27: Feyza Aydin  
+28: Gal Gadot  
+29: Gillian Anderson  
+30: Henry Cavill  
+31: Jackie Chan  
+32: Jake Gyllenhaal  
+33: James Franco  
+34: Jared Padalecki  
+35: Jason Mamoa  
+36: Jason Statham  
+37: Jennifer Aniston  
+38: Jennifer Lawrence  
+39: Jim Parsons  
+40: Joaquin Phoenix  
+41: Johnny Depp  
+42: Joseph Morgan  
+43: Julia Roberts  
+44: Julie Bowen  
+45: Kate Winslet  
+46: Katy Perry  
+47: Keira Knightley  
+48: Kirsten Dunst  
+49: Kivanc Tatlitug  
+50: Kristen Stewart  
+51: Krysten Ritter  
+52: Lionel Messi  
+53: Lisa Kudrow  
+54: Liv Tyler  
+55: Margot Robbie  
+56: Mayim Bialik  
+57: Megan Fox  
+58: Michael Cera  
+59: Neil Patrick Harris  
+60: Orlando Bloom  
+61: Rachel McAdams  
+62: Rashida Jones  
+63: Rihanna  
+64: Robert Downey Jr  
+65: Robert Pattinson  
+66: Rupert Grint  
+67: Ryan Gosling  
+68: Ryan Reynolds  
+69: Scarlett Johansson  
+70: Shakira  
+71: Sophie Turner  
+72: The Weeknd  
+73: Tom Felton  
+74: Tom Hanks  
+75: Tom Hiddleston  
+76: Unknown  
+77: Zendaya  
+78: Zlatan Ibrahimovic  
+79: Zoe Saldana  
